@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W202](previewimage.png)
 
+## History
+
+When the W202 succeeded the 190 in 1993, it introduced the **C-Class** name. Mercedes-Benz gave customers a new way to specify a compact saloon. Classic, Esprit, Elegance and Sport trim lines offered different combinations of upholstery, body detailing and suspension alongside the choice of engine.
+
+That autumn the C 36 AMG became the first production model jointly developed by Mercedes-Benz and AMG under their cooperation agreement. Its 3.6-litre straight-six gave the new compact range a performance flagship. In 1996 the S202 became the first factory estate in this class, bringing the same choice of engines and trim to a more versatile body.
+
+Two particularly different engines arrived in 1997. The C 220 CDI introduced common-rail diesel injection to the C-Class, while the C 43 AMG brought a 4.3-litre V8 to both saloon and estate. Estate production continued into 2001, a year beyond the saloon.
+
 ## Installation
 
 1. [Download 900000202.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W202/raw/refs/heads/main/production/900000202.zip).
