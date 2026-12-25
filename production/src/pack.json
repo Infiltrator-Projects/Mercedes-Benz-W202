@@ -1,0 +1,2055 @@
+{
+  "id": "900000202",
+  "repo": "Mercedes-Benz-W202",
+  "pack": "W202",
+  "series": 202,
+  "brand": "MB",
+  "mark": "W202",
+  "title": "Mercedes-Benz W202",
+  "note": "Mercedes-Benz W202 covers 27 configurations with in-game availability spanning 1993–2001. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Mercedes-Benz W202 covers 27 configurations with in-game availability spanning 1993–2001. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2"
+  ],
+  "gears": 4,
+  "rpm": 24,
+  "cylinders": 4,
+  "vehicles": {
+    "w202_c180": {
+      "name": "Mercedes-Benz C 180 (W202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 180 (W202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 193",
+        "$MOVEMENT_POWER_KW 90",
+        "$MOVEMENT_EMPTY_WEIGHT 1.350",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1993 2000",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.68831 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.68831 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.68929 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.68929 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.67354 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.67354 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.67354 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.67354 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23140 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 193,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        52.88,
+        92.53,
+        152.02,
+        193.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.416,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.32,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "w202_c200": {
+      "name": "Mercedes-Benz C 200 (W202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 200 (W202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 100",
+        "$MOVEMENT_EMPTY_WEIGHT 1.370",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1993 2000",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.68831 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.68831 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.68929 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.68929 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.67354 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.67354 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.67354 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.67354 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23140 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        54.79,
+        95.89,
+        157.53,
+        200.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.416,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.32,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "w202_c200cdi": {
+      "name": "Mercedes-Benz C 200 CDI (W202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 200 CDI (W202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 185",
+        "$MOVEMENT_POWER_KW 75",
+        "$MOVEMENT_EMPTY_WEIGHT 1.430",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1998 2000",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.68831 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.68831 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.68929 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.68929 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.67354 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.67354 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.67354 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.67354 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23140 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 185,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        50.68,
+        88.7,
+        145.72,
+        185.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.416,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.32,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "w202_c200diesel": {
+      "name": "Mercedes-Benz C 200 Diesel (W202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 200 Diesel (W202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 160",
+        "$MOVEMENT_POWER_KW 55",
+        "$MOVEMENT_EMPTY_WEIGHT 1.35",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1993 1995",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.68831 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.68831 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.68929 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.68929 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.67354 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.67354 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.67354 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.67354 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23140 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 160,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        43.84,
+        76.71,
+        126.03,
+        160.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.416,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.32,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "w202_c220": {
+      "name": "Mercedes-Benz C 220 (W202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 220 (W202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 110",
+        "$MOVEMENT_EMPTY_WEIGHT 1.390",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1993 1996",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.68831 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.68831 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.68929 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.68929 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.67354 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.67354 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.67354 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.67354 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23140 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        57.53,
+        100.68,
+        165.41,
+        210.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.416,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.32,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "w202_c220cdi": {
+      "name": "Mercedes-Benz C 220 CDI (W202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 220 CDI (W202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 198",
+        "$MOVEMENT_POWER_KW 92",
+        "$MOVEMENT_EMPTY_WEIGHT 1.470",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1997 2000",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.68831 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.68831 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.68929 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.68929 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.67354 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.67354 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.67354 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.67354 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23140 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 198,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        54.25,
+        94.93,
+        155.96,
+        198.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.416,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.32,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "w202_c220diesel": {
+      "name": "Mercedes-Benz C 220 Diesel (W202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 220 Diesel (W202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 175",
+        "$MOVEMENT_POWER_KW 70",
+        "$MOVEMENT_EMPTY_WEIGHT 1.400",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1993 1998",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.68831 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.68831 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.68929 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.68929 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.67354 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.67354 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.67354 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.67354 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23140 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 175,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        47.95,
+        83.9,
+        137.84,
+        175.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.416,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.32,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "w202_c230": {
+      "name": "Mercedes-Benz C 230 (W202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 230 (W202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 110",
+        "$MOVEMENT_EMPTY_WEIGHT 1.410",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1996 1997",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.68831 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.68831 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.68929 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.68929 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.67354 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.67354 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.67354 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.67354 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23140 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        57.53,
+        100.68,
+        165.41,
+        210.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.416,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.32,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "w202_c230kompressor": {
+      "name": "Mercedes-Benz C 230 Kompressor (W202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 230 Kompressor (W202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 230",
+        "$MOVEMENT_POWER_KW 142",
+        "$MOVEMENT_EMPTY_WEIGHT 1.450",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1995 2000",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.68831 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.68831 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.68929 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.68929 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.67354 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.67354 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.67354 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.67354 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23140 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 230,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        63.01,
+        110.27,
+        181.16,
+        230.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.416,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.32,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "w202_c240": {
+      "name": "Mercedes-Benz C 240 (W202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 240 (W202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 218",
+        "$MOVEMENT_POWER_KW 125",
+        "$MOVEMENT_EMPTY_WEIGHT 1.480",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1997 2000",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.68831 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.68831 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.68929 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.68929 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.67354 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.67354 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.67354 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.67354 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23140 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 218,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        59.73,
+        104.52,
+        171.71,
+        218.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.416,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.32,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "w202_c250diesel": {
+      "name": "Mercedes-Benz C 250 Diesel (W202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 250 Diesel (W202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 190",
+        "$MOVEMENT_POWER_KW 83",
+        "$MOVEMENT_EMPTY_WEIGHT 1.440",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1993 1996",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.68831 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.68831 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.68929 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.68929 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.67354 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.67354 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.67354 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.67354 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23140 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 190,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        52.05,
+        91.1,
+        149.66,
+        190.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.416,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.32,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "w202_c250turbodiesel": {
+      "name": "Mercedes-Benz C 250 Turbodiesel (W202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 250 Turbodiesel (W202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 203",
+        "$MOVEMENT_POWER_KW 110",
+        "$MOVEMENT_EMPTY_WEIGHT 1.490",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1995 2000",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.68831 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.68831 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.68929 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.68929 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.67354 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.67354 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.67354 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.67354 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23140 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 203,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        55.62,
+        97.33,
+        159.9,
+        203.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.416,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.32,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "w202_c280_1993": {
+      "name": "Mercedes-Benz C 280 (W202) [142 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 280 (W202) [142 kW]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 230",
+        "$MOVEMENT_POWER_KW 142",
+        "$MOVEMENT_EMPTY_WEIGHT 1.480",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1993 1997",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.68831 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.68831 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.68929 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.68929 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.67354 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.67354 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.67354 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.67354 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23140 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 230,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        63.01,
+        110.27,
+        181.16,
+        230.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.416,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.32,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "w202_c280_1997": {
+      "name": "Mercedes-Benz C 280 (W202) [145 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 280 (W202) [145 kW]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 232",
+        "$MOVEMENT_POWER_KW 145",
+        "$MOVEMENT_EMPTY_WEIGHT 1.490",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1997 2000",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.68831 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.68831 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.68929 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.68929 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.67354 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.67354 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.67354 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.67354 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23140 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 232,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        63.56,
+        111.23,
+        182.74,
+        232.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.416,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.32,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "w202_c36amg": {
+      "name": "Mercedes-Benz C 36 AMG (W202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 36 AMG (W202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 206",
+        "$MOVEMENT_EMPTY_WEIGHT 1.560",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1993 1997",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.68831 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.68831 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.68929 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.68929 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.67354 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.67354 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.67354 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.67354 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23140 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        68.49,
+        119.86,
+        196.92,
+        250.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.416,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.32,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "w202_c43amg": {
+      "name": "Mercedes-Benz C 43 AMG (W202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 43 AMG (W202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 225",
+        "$MOVEMENT_EMPTY_WEIGHT 1.570",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1997 2000",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.68831 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.68831 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.68929 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.68929 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.67354 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.67354 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.67354 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.67354 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23140 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        68.49,
+        119.86,
+        196.92,
+        250.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.416,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.32,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "w202_c55amg": {
+      "name": "Mercedes-Benz C 55 AMG (W202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 55 AMG (W202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 255",
+        "$MOVEMENT_EMPTY_WEIGHT 1.610",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1998 2000",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.68831 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.68831 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.68929 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.68929 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.67354 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.67354 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.67354 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.67354 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23140 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        68.49,
+        119.86,
+        196.92,
+        250.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.416,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.32,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "s202_c180": {
+      "name": "Mercedes-Benz C 180 (S202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 180 (S202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 185",
+        "$MOVEMENT_POWER_KW 90",
+        "$MOVEMENT_EMPTY_WEIGHT 1.430",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1996 2000",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.70629 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.70629 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.70730 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.70730 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.69113 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.69113 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.69113 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.69113 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23745 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 185,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        50.68,
+        88.7,
+        145.72,
+        185.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.525,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.3284,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "s202_c200": {
+      "name": "Mercedes-Benz C 200 (S202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 200 (S202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 195",
+        "$MOVEMENT_POWER_KW 100",
+        "$MOVEMENT_EMPTY_WEIGHT 1.450",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1996 2000",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.70629 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.70629 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.70730 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.70730 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.69113 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.69113 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.69113 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.69113 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23745 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 195,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        53.42,
+        93.49,
+        153.6,
+        195.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.525,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.3284,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "s202_c200cdi": {
+      "name": "Mercedes-Benz C 200 CDI (S202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 200 CDI (S202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 180",
+        "$MOVEMENT_POWER_KW 75",
+        "$MOVEMENT_EMPTY_WEIGHT 1.510",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1998 2001",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.70629 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.70629 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.70730 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.70730 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.69113 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.69113 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.69113 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.69113 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23745 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 180,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        49.32,
+        86.3,
+        141.78,
+        180.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.525,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.3284,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "s202_c220cdi": {
+      "name": "Mercedes-Benz C 220 CDI (S202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 220 CDI (S202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 195",
+        "$MOVEMENT_POWER_KW 92",
+        "$MOVEMENT_EMPTY_WEIGHT 1.540",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1998 2001",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.70629 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.70629 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.70730 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.70730 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.69113 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.69113 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.69113 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.69113 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23745 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 195,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        53.42,
+        93.49,
+        153.6,
+        195.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.525,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.3284,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "s202_c220diesel": {
+      "name": "Mercedes-Benz C 220 Diesel (S202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 220 Diesel (S202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 170",
+        "$MOVEMENT_POWER_KW 70",
+        "$MOVEMENT_EMPTY_WEIGHT 1.470",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1996 1998",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.70629 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.70629 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.70730 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.70730 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.69113 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.69113 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.69113 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.69113 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23745 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 170,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        46.58,
+        81.51,
+        133.9,
+        170.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.525,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.3284,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "s202_c230kompressor": {
+      "name": "Mercedes-Benz C 230 Kompressor (S202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 230 Kompressor (S202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 225",
+        "$MOVEMENT_POWER_KW 142",
+        "$MOVEMENT_EMPTY_WEIGHT 1.500",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1997 2000",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.70629 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.70629 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.70730 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.70730 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.69113 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.69113 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.69113 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.69113 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23745 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 225,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        61.64,
+        107.88,
+        177.23,
+        225.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.525,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.3284,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "s202_c240": {
+      "name": "Mercedes-Benz C 240 (S202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 240 (S202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 215",
+        "$MOVEMENT_POWER_KW 125",
+        "$MOVEMENT_EMPTY_WEIGHT 1.540",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1997 2001",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.70629 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.70629 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.70730 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.70730 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.69113 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.69113 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.69113 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.69113 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23745 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 215,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        58.9,
+        103.08,
+        169.35,
+        215.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.525,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.3284,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "s202_c250turbodiesel": {
+      "name": "Mercedes-Benz C 250 Turbodiesel (S202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 250 Turbodiesel (S202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 110",
+        "$MOVEMENT_EMPTY_WEIGHT 1.540",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1996 2001",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.70629 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.70629 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.70730 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.70730 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.69113 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.69113 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.69113 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.69113 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23745 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        54.79,
+        95.89,
+        157.53,
+        200.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.525,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.3284,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "s202_c280": {
+      "name": "Mercedes-Benz C 280 (S202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 280 (S202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 225",
+        "$MOVEMENT_POWER_KW 145",
+        "$MOVEMENT_EMPTY_WEIGHT 1.550",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1997 2001",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.70629 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.70629 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.70730 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.70730 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.69113 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.69113 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.69113 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.69113 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23745 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 225,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        61.64,
+        107.88,
+        177.23,
+        225.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.525,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.3284,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    },
+    "s202_c43amg": {
+      "name": "Mercedes-Benz C 43 AMG (S202)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz C 43 AMG (S202)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 225",
+        "$MOVEMENT_EMPTY_WEIGHT 1.640",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1997 2000",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61250 0.70629 2.17552",
+        "$LIGHT_FORWARD 0.61250 0.70629 2.17552",
+        "$LIGHT_BLINKER -0.76755 0.70730 2.12767",
+        "$LIGHT_BLINKER 0.76755 0.70730 2.12767",
+        "$LIGHT_BACKWARD -0.54701 0.69113 -2.19734",
+        "$LIGHT_BACKWARD 0.54701 0.69113 -2.19734",
+        "$LIGHT_BLINKER -0.73577 0.69113 -2.22236",
+        "$LIGHT_BLINKER 0.73577 0.69113 -2.22236",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42181 0.23745 -2.21074",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        68.49,
+        119.86,
+        196.92,
+        250.0
+      ],
+      "dimensions": {
+        "length": 4.518,
+        "height": 1.525,
+        "axle_z": [
+          1.414,
+          -1.276
+        ],
+        "wheel_radius": 0.3284,
+        "track_half": [
+          0.729,
+          0.7088
+        ],
+        "tyre_width": 0.19262
+      }
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "234568",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "1": {
+      "rgb": "d5dddb",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "2": {
+      "rgb": "21222b",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "3": {
+      "rgb": "8d2136",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "4": {
+      "rgb": "606579",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "5": {
+      "rgb": "eae8de",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "6": {
+      "rgb": "8695a1",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "7": {
+      "rgb": "405b59",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "8": {
+      "rgb": "95704c",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "9": {
+      "rgb": "354061",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "10": {
+      "rgb": "a59983",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "11": {
+      "rgb": "619698",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "12": {
+      "rgb": "524055",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "13": {
+      "rgb": "2f3040",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "14": {
+      "rgb": "a1b4bc",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "15": {
+      "rgb": "593d42",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    }
+  }
+}
