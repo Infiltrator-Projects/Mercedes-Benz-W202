@@ -1,0 +1,108 @@
+{
+  "kind": "car",
+  "map": {
+    "w202_c180": "x202",
+    "w202_c200": "x202",
+    "w202_c200cdi": "x202",
+    "w202_c200diesel": "x202",
+    "w202_c220": "x202",
+    "w202_c220cdi": "x202",
+    "w202_c220diesel": "x202",
+    "w202_c230": "x202",
+    "w202_c230kompressor": "x202",
+    "w202_c240": "x202",
+    "w202_c250diesel": "x202",
+    "w202_c250turbodiesel": "x202",
+    "w202_c280_1993": "x202",
+    "w202_c280_1997": "x202",
+    "w202_c36amg": "x202",
+    "w202_c43amg": "x202",
+    "w202_c55amg": "x202",
+    "s202_c180": "s202",
+    "s202_c200": "s202",
+    "s202_c200cdi": "s202",
+    "s202_c220cdi": "s202",
+    "s202_c220diesel": "s202",
+    "s202_c230kompressor": "s202",
+    "s202_c240": "s202",
+    "s202_c250turbodiesel": "s202",
+    "s202_c280": "s202",
+    "s202_c43amg": "s202"
+  },
+  "profiles": {
+    "s202": {
+      "side": [
+        87,
+        78,
+        34,
+        71,
+        42,
+        52,
+        52,
+        48,
+        81,
+        43,
+        106,
+        26,
+        116,
+        24,
+        171,
+        24,
+        182,
+        27,
+        199,
+        43,
+        204,
+        65
+      ],
+      "references": [
+        "https://www.autoweek.com/car-life/classic-cars/a1843621/7-mercedes-benzes-america-never-got/"
+      ]
+    },
+    "x202": {
+      "side": [
+        94,
+        85,
+        47,
+        79,
+        52,
+        67,
+        64,
+        64,
+        91,
+        61,
+        108,
+        50,
+        115,
+        48,
+        140,
+        48,
+        149,
+        50,
+        164,
+        60,
+        185,
+        62,
+        189,
+        78
+      ],
+      "ends": [
+        0.99,
+        0.955,
+        0.854,
+        0.771,
+        0.646,
+        0.998,
+        0.951,
+        0.847,
+        0.735,
+        0.607
+      ],
+      "references": [
+        "https://www.carandclassic.com/pt/leiloes/no-reserve-1998-mercedes-benz-c200-elegance-w202-nV0jD8",
+        "https://www.carandclassic.com/auctions/no-reserve-1998-mercedes-benz-c200-elegance-w202-nV0jD8",
+        "https://auctions.hampsonauctions.com/auction/lot/lot-31---1997-mercedes-benz-c200-elegance/?lot=1030&sd=1"
+      ]
+    }
+  }
+}
